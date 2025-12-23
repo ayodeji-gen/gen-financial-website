@@ -1,0 +1,28 @@
+<svg width="1440" height="811" viewBox="0 0 1440 811" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="1017.5" cy="580.5" r="580.5" fill="url(#paint0_linear_538_1899)"/>
+<path d="M316.5 756.5L310 785H316.5L323.5 762.5" stroke="#94918A"/>
+<path d="M321 770L323.5 785L327.5 784.5L329 759" stroke="#94918A"/>
+<path d="M312.5 785L311 789.5H315.5" stroke="#94918A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M325.5 785L325 789.5H328.5" stroke="#94918A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M313.5 757.5L317.259 745.47C318.006 743.082 320.155 741.408 322.653 741.269L327.5 741L331 758L313.5 757.5Z" fill="#DBD9D1" stroke="#94918A"/>
+<path d="M327 747.5L331.779 745.662C332.751 745.288 333.274 744.23 332.98 743.231L331 736.5" stroke="#94918A"/>
+<path d="M321.5 746.5L320.439 751.453C320.175 752.683 320.707 753.946 321.77 754.618L329.5 759.5L330.5 762.5" stroke="#94918A"/>
+<circle cx="324.5" cy="735.5" r="3.5" fill="#DBD9D1" stroke="#94918A"/>
+<path d="M328.377 735.956L331.379 735.575" stroke="#94918A" stroke-width="2"/>
+<path d="M331.358 735.578L336.161 734.969" stroke="#94918A" stroke-width="3"/>
+<path d="M336.129 734.973L343.994 733.976" stroke="#94918A" stroke-width="4"/>
+<path d="M343.617 731L344.372 736.952" stroke="#94918A" stroke-width="2"/>
+<path d="M136 760.5L-34 821.5V843H354.5L484 789L459 773L273 793L136 760.5Z" fill="#EFEFEF" stroke="#94918A"/>
+<path d="M320.189 591L-199 777.327V843H987.5L1383 678.055L1306.65 629.182L738.595 690.273L320.189 591Z" stroke="#94918A"/>
+<path d="M1220.5 590.5L494 843H1444.5V590.5L1367 570L1285.5 617.5L1220.5 590.5Z" fill="white" stroke="#94918A"/>
+<path d="M1114.5 675L1221.5 589.5L356.928 831.5L956 827.5L1084 748L1046.5 755.5L1157.5 669.5L1114.5 675Z" fill="#EEEEEE" stroke="#94918A"/>
+<path d="M1221 591V557.5" stroke="#94918A"/>
+<path d="M1241.07 563.5L1237.58 568.723L1237.4 569L1237.58 569.277L1241.07 574.5H1228.5V563.5H1241.07Z" fill="#DBD9D1" stroke="#94918A"/>
+<rect x="1220" y="560" width="14" height="12" fill="#EEEEEE" stroke="#94918A"/>
+<defs>
+<linearGradient id="paint0_linear_538_1899" x1="1170.5" y1="546" x2="1076.5" y2="845" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAF9F9"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

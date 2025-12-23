@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-opensauce-sans: var(--font-opensauce-sans);
+  --font-opensauce-one: var(--font-opensauce-one);
+  --font-playfair-display: var(--font-playfair-display);
+  --color-primary: #0A0D12;
+  --color-secondary: #414651;
+}
