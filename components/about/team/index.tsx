@@ -1,18 +1,16 @@
 import React from "react";
+import Image from "next/image";
 
 const Team = () => {
   return (
     <div
-      className="w-full relative bg-cover bg-center py-[96px] px-6 md:px-[120px]"
+      className="w-full relative bg-cover bg-center  lg:pl-30"
       style={{
         backgroundImage:
           "url('https://res.cloudinary.com/dfr09lyn8/image/upload/v1766477716/curtain-wall-building_1_t2ymmj.png')",
       }}
     >
-      {/* Dark Overlay
-      <div className="absolute inset-0 bg-black/50 mix-blend-multiply pointer-events-none" /> */}
-
-      <div className="max-w-[1440px] mx-auto relative z-10 flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-0">
+      <div className="max-w-[1440px] w-full mx-auto  relative z-10 flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-0">
         {/* Left Content */}
         <div className="w-full lg:w-[452px] flex flex-col gap-6 text-white lg:sticky lg:top-32">
           <h2 className="font-playfair-display font-medium text-[40px] leading-normal tracking-[-0.8px]">
@@ -27,11 +25,13 @@ const Team = () => {
 
         {/* Right Grid */}
         <div className="w-full lg:w-[752px] grid grid-cols-1 md:grid-cols-2">
-          {/* Card 1: Image Placeholder */}
           <div className="bg-[#fbfbfb] h-[343px] w-full relative overflow-hidden">
-            <div className="w-full h-full bg-gray-300 flex items-center justify-center text-gray-500">
-              Image Placeholder
-            </div>
+            <Image
+              src="https://res.cloudinary.com/dfr09lyn8/image/upload/v1765358559/ayo_jjvjte.png"
+              alt="Ayo Allu"
+              fill
+              className="object-cover"
+            />
           </div>
 
           {/* Card 2: Ayo Allu */}
@@ -94,16 +94,22 @@ const Team = () => {
 
           {/* Card 4: Image Placeholder */}
           <div className="bg-[#fbfbfb] h-[343px] w-full relative overflow-hidden">
-            <div className="w-full h-full bg-gray-300 flex items-center justify-center text-gray-500">
-              Image Placeholder
-            </div>
+            <Image
+              src="https://res.cloudinary.com/dfr09lyn8/image/upload/v1765358525/olamide_z8nbgt.png"
+              alt="Olamide Aremu"
+              fill
+              className="object-cover"
+            />
           </div>
 
           {/* Card 5: Image Placeholder */}
           <div className="bg-[#fbfbfb] h-[343px] w-full relative overflow-hidden">
-            <div className="w-full h-full bg-gray-300 flex items-center justify-center text-gray-500">
-              Image Placeholder
-            </div>
+            <Image
+              src="https://res.cloudinary.com/dfr09lyn8/image/upload/v1765358531/Babatunde_Esanju_c4li7p.png"
+              alt="Tunde Esanju"
+              fill
+              className="object-cover"
+            />
           </div>
 
           {/* Card 6: Tunde Esanju */}
