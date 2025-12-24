@@ -4,14 +4,14 @@ import React from "react";
 const Hero = () => {
   return (
     <div
-      className="w-full h-screen relative bg-cover bg-center bg-[#000f1b]"
+      className="w-full h-screen relative bg-cover bg-center px-30 bg-[#000f1b]"
       style={{
         backgroundImage: `url(${images.compliance_bg.src})`,
       }}
     >
       {/* Content Container */}
-      <div className="max-w-[1440px] mx-auto h-full bg-blue-500 flex flex-col justify-center relative z-10">
-        <div className="flex flex-col gap-[40px] max-w-[640px] pl-6 md:pl-[120px]  bg-red-900 text-white">
+      <div className="max-w-[1440px] mx-auto h-full  flex flex-col justify-center relative z-10">
+        <div className="flex flex-col gap-[40px] max-w-[600px]  text-white">
           {/* Title and Description */}
           <div className="flex flex-col gap-[16px]">
             <h1 className="font-playfair-display font-medium text-[54px] leading-[62px] tracking-[-1.08px]">

@@ -21,17 +21,18 @@ const RegulatoryApproach = () => {
 
   return (
     <div
-      className="w-full min-h-screen relative bg-no-repeat bg-cover bg-white py-[96px]"
+      className="w-full min-h-screen relative bg-no-repeat bg-cover bg-white"
       style={{
         backgroundImage:
-          "url('https://res.cloudinary.com/dfr09lyn8/image/upload/v1766487952/grayscale-photo-building_1_1_wy8sn3.png')"
-        
+          "url('https://res.cloudinary.com/dfr09lyn8/image/upload/v1766487952/grayscale-photo-building_1_1_wy8sn3.png')",
       }}
     >
-
       {/* Content Container */}
-      <div className="max-w-[1440px] mx-auto flex flex-col justify-center items-center lg:items-end px-6 md:px-[120px] relative z-10">
-        <div className="w-full max-w-[452px] flex flex-col gap-[68px]">
+      <div className="max-w-[1440px] mx-auto w-full h-full flex flex-col justify-center  lg:items-start  relative z-10">
+        <div
+          style={{ backgroundBlendMode: "multiply" }}
+          className="w-full flex-1 h-full  max-w-[50%] px-6 md:p-30 bg-[rgba(230,229,229,1)]/20  backdrop-blur-md flex flex-col gap-17"
+        >
           {/* Title */}
           <div className="w-full flex flex-col items-start gap-[16px]">
             <h2 className="font-playfair-display font-medium text-[40px] leading-normal text-primary tracking-[-0.8px]">
