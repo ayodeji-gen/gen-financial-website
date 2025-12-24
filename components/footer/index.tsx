@@ -4,9 +4,9 @@ import { images } from "@/utils/images";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#e6e5e5] w-full flex flex-col gap-[120px] relative">
+    <footer className="bg-[#e6e5e5] w-full px-30 flex flex-col gap-[120px] relative">
       <div className="w-full max-w-[1440px] mx-auto flex flex-col items-center pt-[64px] pb-[48px]">
-        <div className="w-full  px-[32px] flex flex-col items-start">
+        <div className="w-full   flex flex-col items-start">
           <div className="w-full flex flex-wrap items-start gap-[48px_64px]">
             {/* Logo and supporting text */}
             <div className="flex-1 flex flex-col gap-[24px] items-start min-w-[320px] max-w-[320px]">

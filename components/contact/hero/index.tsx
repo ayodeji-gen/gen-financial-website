@@ -22,7 +22,7 @@ const Hero = () => {
         </div>
 
  
-        <div className="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-[500px] lg:w-[550px] h-[400px] lg:h-[599px]">
+        <div className="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-[500px] lg:w-[560px] 2xl:w-[700px] h-[400px] lg:h-[599px]">
           <Image
             src={images.contact_img}
             alt="Contact illustration"

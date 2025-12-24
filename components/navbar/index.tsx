@@ -20,7 +20,9 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
   const pathname = usePathname();
 
   const isLightText =
-    pathname.includes("/about-us") || pathname.includes("/compliance");
+    pathname.includes("/about-us") ||
+    pathname.includes("/compliance") ||
+    pathname.includes("/contact");
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setHasScrolled(latest > 50);
@@ -70,10 +72,10 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
 
             {/* Dropdown Menu */}
             {isCompanyDropdownOpen && (
-              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-[#13161b] rounded-[12px] px-[31px] py-[26px] min-w-[211px]">
+              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-[#13161b] rounded-[12px] py-[26px] px-2 min-w-[211px]">
                 <Link
                   href="/about-us"
-                  className="flex items-center px-[16px] py-[10px] rounded-[4px] hover:bg-white/10 transition-colors"
+                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
                 >
                   <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
                     About Us
@@ -81,7 +83,7 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
                 </Link>
                 <Link
                   href="/compliance"
-                  className="flex items-center px-[16px] py-[10px] rounded-[4px] hover:bg-white/10 transition-colors"
+                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
                 >
                   <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
                     Compliance
@@ -89,7 +91,7 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
                 </Link>
                 <Link
                   href="/"
-                  className="flex items-center px-[16px] py-[10px] rounded-[4px] hover:bg-white/10 transition-colors"
+                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
                 >
                   <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
                     People

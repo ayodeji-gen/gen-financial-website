@@ -43,7 +43,7 @@ const ContactForm = () => {
   };
 
   return (
-    <section className="bg-[#faf9f9] w-full px-6 py-12 md:py-16 lg:py-24">
+    <section className="bg-[#faf9f9] w-full px-6 lg:px-30 py-12 md:py-16 lg:py-24">
       <div className="max-w-[1440px] mx-auto">
         {/* Form Container */}
         <div className="bg-[#f1f1ef] rounded-[8px] p-6 md:p-12 lg:p-[92px] mb-12 md:mb-16">
