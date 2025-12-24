@@ -18,11 +18,35 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
   const { scrollY } = useScroll();
   const [lastScrollY, setLastScrollY] = useState(0);
   const pathname = usePathname();
+  const [closeTimeout, setCloseTimeout] = useState<NodeJS.Timeout | null>(null);
 
   const isLightText =
     pathname.includes("/about-us") ||
     pathname.includes("/compliance") ||
     pathname.includes("/contact");
+
+  const handleDropdownOpen = () => {
+    if (closeTimeout) {
+      clearTimeout(closeTimeout);
+      setCloseTimeout(null);
+    }
+    setIsCompanyDropdownOpen(true);
+  };
+
+  const handleDropdownClose = () => {
+    const timeout = setTimeout(() => {
+      setIsCompanyDropdownOpen(false);
+    }, 150); // 150ms delay before closing
+    setCloseTimeout(timeout);
+  };
+
+  useEffect(() => {
+    return () => {
+      if (closeTimeout) {
+        clearTimeout(closeTimeout);
+      }
+    };
+  }, [closeTimeout]);
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setHasScrolled(latest > 50);
@@ -64,39 +88,46 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
         <div className="flex gap-10 font-semibold">
           <div
             className="relative flex items-end gap-1 cursor-pointer"
-            onMouseEnter={() => setIsCompanyDropdownOpen(true)}
-            onMouseLeave={() => setIsCompanyDropdownOpen(false)}
+            onMouseEnter={handleDropdownOpen}
+            onMouseLeave={handleDropdownClose}
           >
             <p>Company</p>
             <ChevronDownIcon className="w-5 h-5" />
 
+            {/* Invisible bridge to prevent gap issues */}
+            {isCompanyDropdownOpen && (
+              <div className="absolute top-full left-0 right-0 h-2" />
+            )}
+
             {/* Dropdown Menu */}
             {isCompanyDropdownOpen && (
-              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-[#13161b] rounded-[12px] py-[26px] px-2 min-w-[211px]">
-                <Link
-                  href="/about-us"
-                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
-                >
-                  <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
-                    About Us
-                  </p>
-                </Link>
-                <Link
-                  href="/compliance"
-                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
-                >
-                  <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
-                    Compliance
-                  </p>
-                </Link>
-                <Link
-                  href="/"
-                  className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
-                >
-                  <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
-                    People
-                  </p>
-                </Link>
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2">
+                <div className="bg-[#13161b] rounded-[12px] py-[26px] px-2 min-w-[211px] shadow-lg">
+                  <Link
+                    href="/about-us"
+                    className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
+                  >
+                    <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
+                      About Us
+                    </p>
+                  </Link>
+                  <Link
+                    href="/compliance"
+                    className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
+                  >
+                    <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
+                      Compliance
+                    </p>
+                  </Link>
+                  <Link
+                    href="/"
+                    className="flex items-center px-[16px] py-[10px] rounded-[8px] hover:bg-white/10 hover:rounded-[8px] transition-colors"
+                  >
+                    <p className="font-opensauce-one font-medium text-[16px] leading-[24px] text-white">
+                      People
+                    </p>
+                  </Link>
+                </div>
               </div>
             )}
           </div>
