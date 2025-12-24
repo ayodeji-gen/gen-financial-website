@@ -98,9 +98,9 @@ const Navbar = ({ hideOnScroll = true }: NavbarProps) => {
               </div>
             )}
           </div>
-          <span className="flex items-end gap-1 cursor-pointer">
+          <Link href="/contact" className="flex items-end gap-1 cursor-pointer">
             <p>Contact</p>
-          </span>
+          </Link>
         </div>
       </div>
 

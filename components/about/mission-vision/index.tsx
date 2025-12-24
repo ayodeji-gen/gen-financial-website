@@ -3,14 +3,14 @@ import React from "react";
 const MissionVision = () => {
   return (
     <div
-      className="w-full h-screen relative overflow-hidden bg-cover bg-center bg-[#faf9f9]"
+      className="w-full h-screen relative  px-30 overflow-hidden bg-cover bg-center bg-[#faf9f9]"
       style={{
         backgroundImage:
           "url('https://res.cloudinary.com/dfr09lyn8/image/upload/v1766477728/curtain-wall-building_1_1_mztwou.png')",
       }}
     >
       {/* Content */}
-      <div className="max-w-[1440px] mx-auto px-6 md:px-[120px] h-full flex justify-end items-center">
+      <div className="max-w-[1440px] mx-auto h-full flex justify-end items-center">
         <div className="w-full lg:w-[452px] flex flex-col gap-[24px]">
           {/* Title */}
           <div className="w-full flex flex-col items-start gap-[16px]">

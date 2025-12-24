@@ -10,6 +10,14 @@ import genMobile from "@/assets/common/gen-mobile.svg";
 import about_bg from "@/assets/common/about-bg.svg";
 import globe from "@/assets/common/globe.svg";
 import compliance_bg from "@/assets/common/compliance-bg.svg";
+import security from "@/assets/common/security.svg";
+import disclosures from "@/assets/common/disclosures.svg";
+import hammer1 from "@/assets/common/hammer1.svg";
+import investors from "@/assets/common/investors.svg";
+import Clippath from "@/assets/common/Clippath.svg";
+import iGroup from "@/assets/common/iGroup.svg";
+import contact_img from "@/assets/common/contact-img.svg";
+
 
 export const images = {
     logo,
@@ -23,5 +31,12 @@ export const images = {
     genMobile,
     about_bg,
     globe,
-    compliance_bg
+    compliance_bg,
+    security,
+    disclosures,
+    hammer1,
+    investors,
+    Clippath,
+    iGroup,
+    contact_img,
 };
