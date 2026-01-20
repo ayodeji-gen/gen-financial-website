@@ -17,6 +17,7 @@ const ScrollTexts = () => {
 
     const words = textRef.current.querySelectorAll(".word");
 
+    
     gsap
       .timeline({
         scrollTrigger: {
